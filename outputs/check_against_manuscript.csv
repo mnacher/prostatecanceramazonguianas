@@ -1,0 +1,34 @@
+quantity,manuscript,pipeline,difference
+FG deaths 2001-2024,347.0,347.0,0.0
+FG rate 2019-2023 (WHO),20.0,20.17,0.17
+  lower CI,16.2,16.36,0.16
+  upper CI,24.4,24.63,0.23
+FG rate 2019-2023 (ESP2013),56.3,57.02,0.72
+FG 2001-2005,25.5,25.52,0.02
+FG 2006-2010,26.4,26.38,-0.02
+FG 2011-2015,18.3,18.33,0.03
+FG 2016-2020,21.6,21.72,0.12
+France CepiDc 2019-2023 (WHO),10.9,10.85,-0.05
+Ratio FG/France,1.8,1.86,0.06
+GBD France 2019-2023,18.1,18.08,-0.02
+GBD/CepiDc France,1.7,1.67,-0.03
+FG on GBD scale,33.3,33.61,0.31
+  lower,27.0,27.27,0.27
+  upper,41.0,41.05,0.05
+FG YLL rate,291.0,295.96,4.96
+Sensitivity (both redistributed),36.1,36.57,0.47
+FG ill-defined share (men),0.17,0.17,0.0
+France ill-defined share (men),0.11,0.1,-0.01
+Lung 2019-2023 (WHO),12.3,12.24,-0.06
+Colorectal 2019-2023,9.2,9.24,0.04
+Guyana GBD 2019-2023,54.7,54.68,-0.02
+Colombia GBD 2019-2023,17.2,17.2,0.0
+"Trend, annual % change",-1.5,-1.46,0.04
+  lower,-3.0,-2.94,0.06
+  upper,0.0,0.04,0.04
+  p,0.05,0.06,0.01
+  dispersion,0.87,0.77,-0.1
+France 1990,35.3,35.3,0.0
+France 2023,18.5,18.5,0.0
+France change %,-48.0,-47.6,0.4
+Peru change %,77.0,76.9,-0.1
